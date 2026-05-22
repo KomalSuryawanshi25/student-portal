@@ -1,0 +1,40 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "email": "rahul@gmail.com",
+      "course": "React",
+      "fees": 45000,
+      "status": "Active",
+      "joiningDate": "2025-01-10"
+    },
+    {
+      "id": 2,
+      "name": "Siddhi Aher",
+      "email": "siddhi@gmail.com",
+      "course": "React",
+      "fees": 45000,
+      "status": "Active",
+      "joiningDate": "2025-01-10"
+    },
+    {
+      "id": 3,
+      "name": "Riya Deore",
+      "email": "riya@gmail.com",
+      "course": "JavaScript",
+      "fees": 30000,
+      "status": "Inactive",
+      "joiningDate": "2025-02-15"
+    },
+    {
+      "id": 4,
+      "name": "Komal Suryawanshi",
+      "email": "komal@gmail.com",
+      "course": "HTML",
+      "fees": 20000,
+      "status": "Inactive",
+      "joiningDate": "2025-03-05"
+    }
+  ]
+}
